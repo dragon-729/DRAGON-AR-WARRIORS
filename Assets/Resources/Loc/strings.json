@@ -1,0 +1,576 @@
+{
+"items": [
+{
+"k": "loading",
+"en": "Loading..."
+},
+{
+"k": "menu_bot",
+"en": "PLAY VS BOT"
+},
+{
+"k": "menu_friend",
+"en": "PLAY WITH FRIEND"
+},
+{
+"k": "menu_fighters",
+"en": "FIGHTERS"
+},
+{
+"k": "menu_tutorial",
+"en": "TUTORIAL"
+},
+{
+"k": "menu_settings",
+"en": "SETTINGS"
+},
+{
+"k": "menu_graphics",
+"en": "GRAPHICS"
+},
+{
+"k": "menu_about",
+"en": "ABOUT"
+},
+{
+"k": "back",
+"en": "BACK"
+},
+{
+"k": "diff_easy",
+"en": "BOT: EASY"
+},
+{
+"k": "diff_medium",
+"en": "BOT: MEDIUM"
+},
+{
+"k": "diff_hard",
+"en": "BOT: HARD"
+},
+{
+"k": "scale_table",
+"en": "SIZE: TABLE"
+},
+{
+"k": "scale_half",
+"en": "SIZE: HALF"
+},
+{
+"k": "scale_life",
+"en": "SIZE: LIFE"
+},
+{
+"k": "arena_small",
+"en": "ARENA: SMALL"
+},
+{
+"k": "arena_medium",
+"en": "ARENA: MEDIUM"
+},
+{
+"k": "arena_large",
+"en": "ARENA: LARGE"
+},
+{
+"k": "start_fight",
+"en": "START FIGHT"
+},
+{
+"k": "select",
+"en": "SELECT"
+},
+{
+"k": "selected",
+"en": "SELECTED"
+},
+{
+"k": "stat_speed",
+"en": "Speed"
+},
+{
+"k": "stat_attack",
+"en": "Attack"
+},
+{
+"k": "stat_defense",
+"en": "Defense"
+},
+{
+"k": "power_level",
+"en": "Power level"
+},
+{
+"k": "style_kai",
+"en": "Balanced striker"
+},
+{
+"k": "style_mira",
+"en": "Fast aerial fighter"
+},
+{
+"k": "host_room",
+"en": "CREATE ROOM"
+},
+{
+"k": "join_room",
+"en": "JOIN ROOM"
+},
+{
+"k": "net_local",
+"en": "HOTSPOT / WI-FI"
+},
+{
+"k": "net_online",
+"en": "ONLINE (SERVER)"
+},
+{
+"k": "friend_help",
+"en": "Both phones must be on the same hotspot or Wi-Fi. Internet is not needed."
+},
+{
+"k": "online_help",
+"en": "Online play needs your own relay server. Enter its address below."
+},
+{
+"k": "marker_on",
+"en": "PRINTED MARKER: ON"
+},
+{
+"k": "marker_off",
+"en": "PRINTED MARKER: OFF"
+},
+{
+"k": "room_code",
+"en": "ROOM CODE"
+},
+{
+"k": "your_address",
+"en": "Your address"
+},
+{
+"k": "server_address",
+"en": "Server address"
+},
+{
+"k": "host_address",
+"en": "Friend's IP (if not listed)"
+},
+{
+"k": "waiting_friend",
+"en": "Waiting for your friend..."
+},
+{
+"k": "friend_joined",
+"en": "Friend joined, not ready yet"
+},
+{
+"k": "friend_ready",
+"en": "Friend is ready!"
+},
+{
+"k": "searching",
+"en": "Searching for rooms..."
+},
+{
+"k": "connect",
+"en": "JOIN"
+},
+{
+"k": "ready_on",
+"en": "I AM READY"
+},
+{
+"k": "ready_off",
+"en": "TAP WHEN READY"
+},
+{
+"k": "waiting_host",
+"en": "Waiting for the host to start..."
+},
+{
+"k": "connecting",
+"en": "Connecting..."
+},
+{
+"k": "err_code",
+"en": "Wrong room code."
+},
+{
+"k": "err_full",
+"en": "This room is full."
+},
+{
+"k": "err_timeout",
+"en": "No answer. Check the network, code and address."
+},
+{
+"k": "err_lost",
+"en": "Connection lost."
+},
+{
+"k": "err_closed",
+"en": "The other player left."
+},
+{
+"k": "reconnecting",
+"en": "Connection problem. Reconnecting..."
+},
+{
+"k": "language",
+"en": "LANGUAGE: ENGLISH"
+},
+{
+"k": "vol_music",
+"en": "Music"
+},
+{
+"k": "vol_effects",
+"en": "Effects and voice"
+},
+{
+"k": "sensitivity",
+"en": "Joystick speed"
+},
+{
+"k": "edit_buttons",
+"en": "MOVE / RESIZE BUTTONS"
+},
+{
+"k": "lefty_on",
+"en": "LEFT HANDED: ON"
+},
+{
+"k": "lefty_off",
+"en": "LEFT HANDED: OFF"
+},
+{
+"k": "lockon_on",
+"en": "LOCK ON: ON"
+},
+{
+"k": "lockon_off",
+"en": "LOCK ON: OFF"
+},
+{
+"k": "vibration_on",
+"en": "VIBRATION: ON"
+},
+{
+"k": "vibration_off",
+"en": "VIBRATION: OFF"
+},
+{
+"k": "q_auto",
+"en": "QUALITY: AUTO"
+},
+{
+"k": "q_low",
+"en": "QUALITY: LOW"
+},
+{
+"k": "q_medium",
+"en": "QUALITY: MEDIUM"
+},
+{
+"k": "q_high",
+"en": "QUALITY: HIGH"
+},
+{
+"k": "occlusion_on",
+"en": "HIDE BEHIND OBJECTS: ON"
+},
+{
+"k": "occlusion_off",
+"en": "HIDE BEHIND OBJECTS: OFF"
+},
+{
+"k": "fps_on",
+"en": "SHOW FPS: ON"
+},
+{
+"k": "fps_off",
+"en": "SHOW FPS: OFF"
+},
+{
+"k": "about_text",
+"en": "Original AR fighting game. Fighters and motion: Microsoft Rocketbox (MIT) and mocap.cs.cmu.edu."
+},
+{
+"k": "edit_hint",
+"en": "Drag a button to move it. Tap it, then change its size."
+},
+{
+"k": "bigger",
+"en": "BIGGER"
+},
+{
+"k": "smaller",
+"en": "SMALLER"
+},
+{
+"k": "reset",
+"en": "RESET"
+},
+{
+"k": "done",
+"en": "DONE"
+},
+{
+"k": "place_arena",
+"en": "PLACE ARENA"
+},
+{
+"k": "st_camera",
+"en": "Starting camera..."
+},
+{
+"k": "st_permission",
+"en": "Please allow the camera. Your real room appears behind the fighters."
+},
+{
+"k": "st_checking",
+"en": "Checking AR support..."
+},
+{
+"k": "st_installing",
+"en": "Installing Google Play Services for AR..."
+},
+{
+"k": "st_unsupported",
+"en": "This phone does not support Google ARCore, so the AR fight cannot start."
+},
+{
+"k": "st_floor",
+"en": "Floor found. Aim where the fight should happen, then press PLACE ARENA."
+},
+{
+"k": "st_move",
+"en": "Move the phone slowly and point it at the floor."
+},
+{
+"k": "st_marker",
+"en": "Point the camera at the printed marker."
+},
+{
+"k": "st_marker_found",
+"en": "Marker found. Press PLACE ARENA."
+},
+{
+"k": "st_dark",
+"en": "Tracking lost: the room is too dark."
+},
+{
+"k": "st_motion",
+"en": "Tracking lost: move the phone more slowly."
+},
+{
+"k": "st_features",
+"en": "Tracking lost: point at a surface with some texture."
+},
+{
+"k": "st_looking",
+"en": "Looking around... move the phone slowly."
+},
+{
+"k": "paused",
+"en": "PAUSED"
+},
+{
+"k": "resume",
+"en": "RESUME"
+},
+{
+"k": "restart",
+"en": "RESTART"
+},
+{
+"k": "move_arena",
+"en": "MOVE ARENA"
+},
+{
+"k": "exit_match",
+"en": "EXIT MATCH"
+},
+{
+"k": "victory",
+"en": "VICTORY"
+},
+{
+"k": "defeat",
+"en": "DEFEAT"
+},
+{
+"k": "draw",
+"en": "DRAW"
+},
+{
+"k": "rematch",
+"en": "REMATCH"
+},
+{
+"k": "waiting_rematch",
+"en": "Waiting for the other player..."
+},
+{
+"k": "msg_ready",
+"en": "READY"
+},
+{
+"k": "msg_fight",
+"en": "FIGHT!"
+},
+{
+"k": "msg_ko",
+"en": "K.O."
+},
+{
+"k": "msg_timeup",
+"en": "TIME UP"
+},
+{
+"k": "msg_counter",
+"en": "COUNTER!"
+},
+{
+"k": "msg_dodge",
+"en": "DODGE"
+},
+{
+"k": "msg_combo",
+"en": "HIT COMBO"
+},
+{
+"k": "msg_clash",
+"en": "BEAM CLASH! Tap PUNCH fast!"
+},
+{
+"k": "btn_punch",
+"en": "PUNCH"
+},
+{
+"k": "btn_kick",
+"en": "KICK"
+},
+{
+"k": "btn_block",
+"en": "BLOCK"
+},
+{
+"k": "btn_dodge",
+"en": "DODGE"
+},
+{
+"k": "btn_boost",
+"en": "BOOST"
+},
+{
+"k": "btn_dash",
+"en": "DASH"
+},
+{
+"k": "btn_fly",
+"en": "FLY"
+},
+{
+"k": "btn_land",
+"en": "LAND"
+},
+{
+"k": "btn_up",
+"en": "UP"
+},
+{
+"k": "btn_down",
+"en": "DOWN"
+},
+{
+"k": "btn_ball",
+"en": "BALL"
+},
+{
+"k": "btn_blast",
+"en": "BLAST"
+},
+{
+"k": "btn_beam",
+"en": "BEAM"
+},
+{
+"k": "btn_wave",
+"en": "WAVE"
+},
+{
+"k": "btn_shock",
+"en": "SHOCK"
+},
+{
+"k": "btn_ultimate",
+"en": "ULTIMATE"
+},
+{
+"k": "btn_aura",
+"en": "AURA"
+},
+{
+"k": "btn_shield",
+"en": "SHIELD"
+},
+{
+"k": "btn_charge",
+"en": "CHARGE"
+},
+{
+"k": "btn_powers",
+"en": "POWERS"
+},
+{
+"k": "tut_move",
+"en": "Drag the joystick to move your fighter."
+},
+{
+"k": "tut_fly",
+"en": "Hold UP to fly, DOWN to come down."
+},
+{
+"k": "tut_tap",
+"en": "Tap the floor: your fighter goes there."
+},
+{
+"k": "tut_punch",
+"en": "Get close and press PUNCH three times."
+},
+{
+"k": "tut_kick",
+"en": "Now try KICK."
+},
+{
+"k": "tut_block",
+"en": "Hold BLOCK to defend."
+},
+{
+"k": "tut_charge",
+"en": "Hold CHARGE until your energy bar is full."
+},
+{
+"k": "tut_ball",
+"en": "Throw an energy BALL."
+},
+{
+"k": "tut_beam",
+"en": "Fire the BEAM!"
+},
+{
+"k": "tut_done",
+"en": "Well done! You are ready to fight."
+},
+{
+"k": "skip",
+"en": "SKIP"
+},
+{
+"k": "err_start",
+"en": "Could not connect. Check Wi-Fi and the address."
+}
+]
+}

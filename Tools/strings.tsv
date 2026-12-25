@@ -1,0 +1,143 @@
+loading	Loading...	लोड हो रहा है...
+menu_bot	PLAY VS BOT	बॉट से लड़ें
+menu_friend	PLAY WITH FRIEND	दोस्त के साथ खेलें
+menu_fighters	FIGHTERS	फ़ाइटर चुनें
+menu_tutorial	TUTORIAL	सीखें
+menu_settings	SETTINGS	सेटिंग
+menu_graphics	GRAPHICS	ग्राफ़िक्स
+menu_about	ABOUT	जानकारी
+back	BACK	वापस
+diff_easy	BOT: EASY	बॉट: आसान
+diff_medium	BOT: MEDIUM	बॉट: मध्यम
+diff_hard	BOT: HARD	बॉट: कठिन
+scale_table	SIZE: TABLE	आकार: टेबल
+scale_half	SIZE: HALF	आकार: आधा
+scale_life	SIZE: LIFE	आकार: असली
+arena_small	ARENA: SMALL	मैदान: छोटा
+arena_medium	ARENA: MEDIUM	मैदान: मध्यम
+arena_large	ARENA: LARGE	मैदान: बड़ा
+start_fight	START FIGHT	लड़ाई शुरू करें
+select	SELECT	चुनें
+selected	SELECTED	चुना गया
+stat_speed	Speed	रफ़्तार
+stat_attack	Attack	ताक़त
+stat_defense	Defense	बचाव
+power_level	Power level	पावर लेवल
+style_kai	Balanced striker	संतुलित योद्धा
+style_mira	Fast aerial fighter	तेज़ हवाई योद्धा
+host_room	CREATE ROOM	रूम बनाएँ
+join_room	JOIN ROOM	रूम से जुड़ें
+net_local	HOTSPOT / WI-FI	हॉटस्पॉट / वाई-फ़ाई
+net_online	ONLINE (SERVER)	ऑनलाइन (सर्वर)
+friend_help	Both phones must be on the same hotspot or Wi-Fi. Internet is not needed.	दोनों फ़ोन एक ही हॉटस्पॉट या वाई-फ़ाई पर हों। इंटरनेट ज़रूरी नहीं।
+online_help	Online play needs your own relay server. Enter its address below.	ऑनलाइन खेलने के लिए आपका अपना रिले सर्वर चाहिए। उसका पता नीचे लिखें।
+marker_on	PRINTED MARKER: ON	छपा मार्कर: चालू
+marker_off	PRINTED MARKER: OFF	छपा मार्कर: बंद
+room_code	ROOM CODE	रूम कोड
+your_address	Your address	आपका पता
+server_address	Server address	सर्वर का पता
+host_address	Friend's IP (if not listed)	दोस्त का IP (सूची में न हो तो)
+waiting_friend	Waiting for your friend...	दोस्त का इंतज़ार...
+friend_joined	Friend joined, not ready yet	दोस्त जुड़ गया, अभी तैयार नहीं
+friend_ready	Friend is ready!	दोस्त तैयार है!
+searching	Searching for rooms...	रूम खोज रहे हैं...
+connect	JOIN	जुड़ें
+ready_on	I AM READY	मैं तैयार हूँ
+ready_off	TAP WHEN READY	तैयार हों तो दबाएँ
+waiting_host	Waiting for the host to start...	होस्ट के शुरू करने का इंतज़ार...
+connecting	Connecting...	जुड़ रहे हैं...
+err_code	Wrong room code.	रूम कोड गलत है।
+err_full	This room is full.	रूम भर चुका है।
+err_timeout	No answer. Check the network, code and address.	जवाब नहीं मिला। नेटवर्क, कोड और पता जाँचें।
+err_lost	Connection lost.	कनेक्शन टूट गया।
+err_closed	The other player left.	दूसरा खिलाड़ी चला गया।
+reconnecting	Connection problem. Reconnecting...	कनेक्शन में दिक्कत। दोबारा जोड़ रहे हैं...
+language	LANGUAGE: ENGLISH	भाषा: हिन्दी
+vol_music	Music	संगीत
+vol_effects	Effects and voice	आवाज़ें
+sensitivity	Joystick speed	जॉयस्टिक रफ़्तार
+edit_buttons	MOVE / RESIZE BUTTONS	बटन हटाएँ / आकार बदलें
+lefty_on	LEFT HANDED: ON	बाएँ हाथ: चालू
+lefty_off	LEFT HANDED: OFF	बाएँ हाथ: बंद
+lockon_on	LOCK ON: ON	दुश्मन पर लॉक: चालू
+lockon_off	LOCK ON: OFF	दुश्मन पर लॉक: बंद
+vibration_on	VIBRATION: ON	कंपन: चालू
+vibration_off	VIBRATION: OFF	कंपन: बंद
+q_auto	QUALITY: AUTO	क्वालिटी: ऑटो
+q_low	QUALITY: LOW	क्वालिटी: कम
+q_medium	QUALITY: MEDIUM	क्वालिटी: मध्यम
+q_high	QUALITY: HIGH	क्वालिटी: ऊँची
+occlusion_on	HIDE BEHIND OBJECTS: ON	चीज़ों के पीछे छिपना: चालू
+occlusion_off	HIDE BEHIND OBJECTS: OFF	चीज़ों के पीछे छिपना: बंद
+fps_on	SHOW FPS: ON	FPS दिखाएँ: चालू
+fps_off	SHOW FPS: OFF	FPS दिखाएँ: बंद
+about_text	Original AR fighting game. Fighters and motion: Microsoft Rocketbox (MIT) and mocap.cs.cmu.edu.	असली दुनिया में AR लड़ाई का गेम। फ़ाइटर और मोशन: Microsoft Rocketbox (MIT) और mocap.cs.cmu.edu.
+edit_hint	Drag a button to move it. Tap it, then change its size.	बटन खींचकर हटाएँ। दबाकर चुनें, फिर आकार बदलें।
+bigger	BIGGER	बड़ा
+smaller	SMALLER	छोटा
+reset	RESET	रीसेट
+done	DONE	हो गया
+place_arena	PLACE ARENA	मैदान रखें
+st_camera	Starting camera...	कैमरा शुरू हो रहा है...
+st_permission	Please allow the camera. Your real room appears behind the fighters.	कैमरा की अनुमति दें। फ़ाइटर के पीछे आपका असली कमरा दिखेगा।
+st_checking	Checking AR support...	AR सपोर्ट जाँच रहे हैं...
+st_installing	Installing Google Play Services for AR...	Google Play Services for AR इंस्टॉल हो रहा है...
+st_unsupported	This phone does not support Google ARCore, so the AR fight cannot start.	इस फ़ोन में Google ARCore सपोर्ट नहीं है, इसलिए AR लड़ाई शुरू नहीं हो सकती।
+st_floor	Floor found. Aim where the fight should happen, then press PLACE ARENA.	ज़मीन मिल गई। जहाँ लड़ाई हो वहाँ निशाना रखें, फिर "मैदान रखें" दबाएँ।
+st_move	Move the phone slowly and point it at the floor.	फ़ोन धीरे-धीरे घुमाएँ और ज़मीन की तरफ़ करें।
+st_marker	Point the camera at the printed marker.	कैमरा छपे हुए मार्कर की तरफ़ करें।
+st_marker_found	Marker found. Press PLACE ARENA.	मार्कर मिल गया। "मैदान रखें" दबाएँ।
+st_dark	Tracking lost: the room is too dark.	ट्रैकिंग रुकी: कमरे में रोशनी कम है।
+st_motion	Tracking lost: move the phone more slowly.	ट्रैकिंग रुकी: फ़ोन धीरे घुमाएँ।
+st_features	Tracking lost: point at a surface with some texture.	ट्रैकिंग रुकी: किसी डिज़ाइन वाली सतह की तरफ़ करें।
+st_looking	Looking around... move the phone slowly.	आसपास देख रहे हैं... फ़ोन धीरे घुमाएँ।
+paused	PAUSED	रुका हुआ
+resume	RESUME	जारी रखें
+restart	RESTART	फिर से शुरू
+move_arena	MOVE ARENA	मैदान दोबारा रखें
+exit_match	EXIT MATCH	मैच छोड़ें
+victory	VICTORY	जीत!
+defeat	DEFEAT	हार
+draw	DRAW	बराबरी
+rematch	REMATCH	दोबारा लड़ें
+waiting_rematch	Waiting for the other player...	दूसरे खिलाड़ी का इंतज़ार...
+msg_ready	READY	तैयार
+msg_fight	FIGHT!	लड़ो!
+msg_ko	K.O.	के.ओ.
+msg_timeup	TIME UP	समय खत्म
+msg_counter	COUNTER!	पलटवार!
+msg_dodge	DODGE	बच गए
+msg_combo	HIT COMBO	लगातार वार
+msg_clash	BEAM CLASH! Tap PUNCH fast!	बीम टक्कर! जल्दी-जल्दी घूँसा दबाएँ!
+btn_punch	PUNCH	घूँसा
+btn_kick	KICK	लात
+btn_block	BLOCK	रोकें
+btn_dodge	DODGE	बचें
+btn_boost	BOOST	तेज़
+btn_dash	DASH	झपट
+btn_fly	FLY	उड़ें
+btn_land	LAND	उतरें
+btn_up	UP	ऊपर
+btn_down	DOWN	नीचे
+btn_ball	BALL	गोला
+btn_blast	BLAST	धमाका
+btn_beam	BEAM	किरण
+btn_wave	WAVE	लहर
+btn_shock	SHOCK	झटका
+btn_ultimate	ULTIMATE	महाशक्ति
+btn_aura	AURA	आभा
+btn_shield	SHIELD	ढाल
+btn_charge	CHARGE	ऊर्जा भरें
+btn_powers	POWERS	शक्तियाँ
+tut_move	Drag the joystick to move your fighter.	जॉयस्टिक खींचकर फ़ाइटर चलाएँ।
+tut_fly	Hold UP to fly, DOWN to come down.	उड़ने के लिए "ऊपर" दबाए रखें, उतरने के लिए "नीचे"।
+tut_tap	Tap the floor: your fighter goes there.	ज़मीन पर टैप करें: फ़ाइटर वहीं जाएगा।
+tut_punch	Get close and press PUNCH three times.	पास जाकर तीन बार "घूँसा" दबाएँ।
+tut_kick	Now try KICK.	अब "लात" मारें।
+tut_block	Hold BLOCK to defend.	बचाव के लिए "रोकें" दबाए रखें।
+tut_charge	Hold CHARGE until your energy bar is full.	ऊर्जा भरने तक "ऊर्जा भरें" दबाए रखें।
+tut_ball	Throw an energy BALL.	ऊर्जा का "गोला" फेंकें।
+tut_beam	Fire the BEAM!	अब "किरण" छोड़ें!
+tut_done	Well done! You are ready to fight.	शाबाश! आप लड़ने के लिए तैयार हैं।
+skip	SKIP	छोड़ें
+err_start	Could not connect. Check Wi-Fi and the address.	कनेक्ट नहीं हुआ। Wi-Fi और address जाँचें।
